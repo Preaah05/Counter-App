@@ -1,0 +1,33 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container{
+    height: 75px;
+    width: 300px;
+    border: 1px solid black;
+    padding: 15px;
+}
+.counter{
+    text-align: center;
+}
+.buttons{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    margin: 15px;
+}
+button{
+    margin: 5px;
+    border: none;
+    border-radius: 9px;
+    padding: 10px;
+    background-color: antiquewhite;
+    cursor: pointer;
+}
